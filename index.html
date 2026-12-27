@@ -4,36 +4,120 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jayesh Somavanshi | AI and Data Science Student</title>
-<meta name="description" content="Portfolio of Jayesh Somavanshi, AI and Data Science student at Sanjivani University.">
+<meta name="description" content="Portfolio of Jayesh Somavanshi, AI and Data Science student at Sanjivani University, Kopargaon.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@400;600;900&display=swap">
 <style>
-body{background:#000;color:#ddd;font-family:sans-serif;max-width:700px;margin:auto;padding:20px;line-height:1.6}
-h1,h2,a{color:#00ff41}
-.box{border:1px solid #00ff41;border-radius:8px;padding:15px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#e9e8e6;color:#111;font-family:Montserrat,system-ui,sans-serif;line-height:1.7}
+main{max-width:1040px;margin:auto;padding:0 24px}
+.script{font-family:'Great Vibes',cursive;font-weight:400}
+header{text-align:center;padding:48px 0 30px}
+.big{font-size:clamp(44px,13.5vw,160px);font-weight:900;letter-spacing:-.04em;line-height:1}
+h1{font-size:clamp(40px,8vw,88px);line-height:1;margin-top:-.45em;position:relative}
+.year{display:inline-block;border:2px solid #111;border-radius:30px;padding:2px 22px;font-weight:600;margin-top:26px}
+h2{font-size:clamp(34px,7vw,68px);font-weight:900;text-transform:uppercase;line-height:1.05;margin-bottom:24px}
+section{padding:60px 0}
+.about{display:grid;grid-template-columns:1fr 1.2fr;gap:48px;align-items:center}
+.mono{aspect-ratio:1;border-radius:50%;background:#111;color:#e9e8e6;display:grid;place-items:center;font-size:clamp(90px,16vw,170px);max-width:340px;width:100%;margin:auto}
+.hi{font-size:36px;margin:-18px 0 12px}
+a{color:inherit}
+.btn{display:inline-block;background:#111;color:#fff;text-decoration:none;border-radius:30px;padding:10px 24px;margin:18px 8px 0 0;font-weight:600}
+.two{display:grid;grid-template-columns:1.2fr 1fr;gap:40px}
+.certs{list-style:none}
+.certs li{padding:14px 0;border-bottom:1px solid #0002;font-weight:600;text-transform:uppercase}
+.certs small{display:block;text-transform:none;font-weight:400;opacity:.6}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(105px,1fr));gap:12px;align-content:start}
+.tile{background:#fff;border-radius:14px;padding:22px 6px;text-align:center;font-weight:600;box-shadow:0 4px 14px #0000000d;transition:.2s}
+.tile:hover{transform:translateY(-4px)}
+.folders{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:30px}
+.folder{background:none;border:0;font:inherit;font-weight:600;text-transform:uppercase;cursor:pointer;color:#111}
+.icon{display:block;position:relative;height:130px;max-width:190px;margin:22px auto 14px;background:#c9c8c5;border-radius:0 12px 12px 12px;transition:.25s}
+.icon::before{content:"";position:absolute;left:0;top:-16px;width:44%;height:18px;background:#c9c8c5;border-radius:10px 14px 0 0}
+.icon::after{content:"";position:absolute;inset:14px 0 0;background:#f8f8f6;border-radius:12px;box-shadow:0 8px 18px #0002;transform-origin:bottom;transition:.25s}
+.folder:hover .icon::after,.folder[aria-expanded=true] .icon::after{transform:perspective(300px) rotateX(-22deg)}
+.detail{background:#fff;border-radius:22px;padding:34px;margin-top:34px}
+.detail h3{font-size:clamp(28px,5vw,48px);font-weight:900;text-transform:uppercase;line-height:1.05;margin-bottom:14px}
+.js .detail{display:none}
+.js .detail.open{display:block;animation:in .4s}
+@keyframes in{from{opacity:0;transform:translateY(16px)}}
+footer{text-align:center;padding:60px 0 40px}
+footer .script{font-size:48px}
+@media(max-width:700px){.about,.two{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<h1>Jayesh Somavanshi</h1>
-<p>B.Tech CSE (AI and Data Science) student at Sanjivani University, Kopargaon.</p>
+<main>
+  <header>
+    <div class="big">PORTFOLIO</div>
+    <h1 class="script">Jayesh Somavanshi</h1>
+    <span class="year">2026</span>
+  </header>
 
-<h2>Skills</h2>
-<p>Python, Java, C, R, DevOps, Git, GitHub, Linux</p>
+  <section class="about">
+    <div class="mono script" aria-hidden="true">JS</div>
+    <div>
+      <h2>About me</h2>
+      <p class="hi script">Hi there, I'm Jayesh!</p>
+      <p>I am a B.Tech CSE (AI and Data Science) student at Sanjivani University, Kopargaon. I am interested in data analytics, and I learn by building projects.</p>
+      <a class="btn" href="https://www.linkedin.com/in/jayeshsomavanshi37">LinkedIn</a>
+      <a class="btn" href="https://github.com/somavanshijayesh-creator">GitHub</a>
+    </div>
+  </section>
 
-<h2>Projects</h2>
-<div class="box">
-<h3>Paper Trading Simulator</h3>
-<p>Buy and sell shares with virtual money, using Python and yfinance.</p>
-<a href="https://github.com/somavanshijayesh-creator/paper-trading">View code</a>
-</div>
+  <section>
+    <h2>Skills &amp;<br>Certificates</h2>
+    <div class="two">
+      <ul class="certs">
+        <li>Introduction to Python<small>IBM</small></li>
+        <li>Data Visualization</li>
+        <li>Introduction to Data Science<small>HP LIFE</small></li>
+      </ul>
+      <div class="tiles">
+        <div class="tile">Python</div><div class="tile">Java</div><div class="tile">C</div><div class="tile">R</div>
+        <div class="tile">DevOps</div><div class="tile">Git</div><div class="tile">GitHub</div><div class="tile">Linux</div>
+      </div>
+    </div>
+  </section>
 
-<h2>Certificates</h2>
-<ul>
-<li>IBM: Introduction to Python</li>
-<li>Data Visualization</li>
-<li>HP LIFE: Introduction to Data Science</li>
-</ul>
+  <section>
+    <h2 style="text-align:center">Projects</h2>
+    <p style="text-align:center">Click on a folder</p>
+    <div class="folders">
+      <button class="folder" aria-controls="p1" aria-expanded="true"><span class="icon"></span>Paper Trading</button>
+      <button class="folder" aria-controls="p2" aria-expanded="false"><span class="icon"></span>Unit Converter</button>
+      <button class="folder" aria-controls="p3" aria-expanded="false"><span class="icon"></span>Typing Speed Tester</button>
+    </div>
+    <article class="detail open" id="p1">
+      <h3>Paper Trading<br>Simulator</h3>
+      <p>Buy and sell Reliance shares with virtual money. Built with Python and yfinance, with data saved in JSON.</p>
+      <a class="btn" href="https://github.com/somavanshijayesh-creator/paper-trading">View code</a>
+    </article>
+    <article class="detail" id="p2">
+      <h3>Unit<br>Converter</h3>
+      <p>A tool to change a measurement from one unit to another.</p>
+      <a class="btn" href="https://github.com/somavanshijayesh-creator/unit-converter">View code</a>
+    </article>
+    <article class="detail" id="p3">
+      <h3>Typing Speed<br>Tester</h3>
+      <p>A program to check your typing speed.</p>
+      <a class="btn" href="https://github.com/somavanshijayesh-creator/typing-speed-tester">View code</a>
+    </article>
+  </section>
 
-<h2>Contact</h2>
-<p><a href="https://github.com/somavanshijayesh-creator">My GitHub</a></p>
-<p><a href="https://www.linkedin.com/in/jayeshsomavanshi37">My LinkedIn</a></p>
+  <footer><p class="script">Let's connect!</p><p>© 2026 Jayesh Somavanshi</p></footer>
+</main>
+<script>
+document.documentElement.classList.add("js");
+const folders = document.querySelectorAll(".folder");
+folders.forEach(f => f.addEventListener("click", () => {
+  folders.forEach(o => {
+    const on = o === f;
+    o.setAttribute("aria-expanded", on);
+    document.getElementById(o.getAttribute("aria-controls")).classList.toggle("open", on);
+  });
+}));
+</script>
 </body>
 </html>
